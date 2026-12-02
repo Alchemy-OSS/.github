@@ -3,7 +3,7 @@
   <h1>Alchemy</h1>
 
   <p><b>Game servers that sleep when nobody plays.</b><br>
-  Open source game server hosting for Minecraft, Team Fortress 2 and Counter-Strike 2.</p>
+  Open source game server hosting for Minecraft, Team Fortress 2, Counter-Strike 2 and, in beta, Garry's Mod, Left 4 Dead 2, Rust, Valheim, Palworld, Terraria, Satisfactory and Project Zomboid.</p>
 
   <p>
     <a href="https://github.com/Alchemy-OSS/alchemy"><img src="https://shieldcn.dev/badge/github-Alchemy--OSS%2Falchemy-black.png?logo=github" alt="GitHub" /></a>
