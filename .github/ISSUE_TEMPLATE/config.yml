@@ -1,8 +1,5 @@
-blank_issues_enabled: false
+blank_issues_enabled: true
 contact_links:
   - name: Docs
     url: https://alchemy-docs.titan.tf
     about: Guides and the API reference.
-  - name: Report a security problem
-    url: https://github.com/Alchemy-OSS/.github/blob/main/SECURITY.md
-    about: Report it privately, not in a public issue.
